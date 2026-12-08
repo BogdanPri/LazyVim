@@ -91,6 +91,10 @@ end, {
   desc = "Toggle selected bits (0 ↔ 1)",
 })
 
+-- vim.keymap.set("n", "<leader>ip", function()
+--   Snacks.image.hover()
+-- end, { desc = "Hover image under cursor" })
+
 -- Add Russian langmap
 vim.opt.langmap =
   "яq,вw,еe,рr,тt,ыy,уu,иi,оo,пp,ш[,щ]," ..
