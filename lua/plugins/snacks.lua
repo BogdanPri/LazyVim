@@ -8,8 +8,8 @@ return {
         inline = false,
         float = true,
         conceal = true,
-        max_width = 160,
-        max_height = 50,
+        max_width = 80,
+        max_height = 40,
       },
       math = {
         enabled = true,
